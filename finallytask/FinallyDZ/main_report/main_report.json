@@ -1,0 +1,65 @@
+[
+    {
+        "source":"Vulners",
+        "severity":"high",
+        "indicator":"CVE-2024-3400",
+        "details":"PAN-OS Command Injection Vulnerability",
+        "score":10.0
+    },
+    {
+        "source":"Vulners",
+        "severity":"high",
+        "indicator":"CVE-2023-34362",
+        "details":"MOVEit Transfer SQL Injection Vulnerability",
+        "score":9.8
+    },
+    {
+        "source":"Vulners",
+        "severity":"medium",
+        "indicator":"CVE-2022-XXXX",
+        "details":"Example High Severity Vulnerability",
+        "score":7.5
+    },
+    {
+        "source":"VirusTotal",
+        "severity":"high",
+        "indicator":"198.51.100.77",
+        "details":"Тип объекта: ip_address; Вредоносных обнаружений: 8; Подозрительных: 2",
+        "score":8.0
+    },
+    {
+        "source":"Suricata",
+        "severity":"medium",
+        "indicator":"192.168.1.25",
+        "details":"Обнаружено DNS-событий: 4",
+        "score":4.0
+    },
+    {
+        "source":"Suricata",
+        "severity":"medium",
+        "indicator":"192.168.1.25",
+        "details":"ET POLICY Possible DNS tunneling activity",
+        "score":2.0
+    },
+    {
+        "source":"Suricata",
+        "severity":"high",
+        "indicator":"192.168.1.25",
+        "details":"ET INFO Suspicious high-frequency DNS TXT queries",
+        "score":1.0
+    },
+    {
+        "source":"Suricata",
+        "severity":"medium",
+        "indicator":"198.51.100.77",
+        "details":"ET SCAN SSH connection attempt",
+        "score":2.0
+    },
+    {
+        "source":"Suricata",
+        "severity":"high",
+        "indicator":"192.168.1.55",
+        "details":"ET MALWARE Suspicious outbound TLS connection (simulation)",
+        "score":1.0
+    }
+]

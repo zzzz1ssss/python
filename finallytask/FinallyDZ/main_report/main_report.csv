@@ -1,0 +1,10 @@
+﻿source,severity,indicator,details,score
+Vulners,high,CVE-2024-3400,PAN-OS Command Injection Vulnerability,10.0
+Vulners,high,CVE-2023-34362,MOVEit Transfer SQL Injection Vulnerability,9.8
+Vulners,medium,CVE-2022-XXXX,Example High Severity Vulnerability,7.5
+VirusTotal,high,198.51.100.77,Тип объекта: ip_address; Вредоносных обнаружений: 8; Подозрительных: 2,8.0
+Suricata,medium,192.168.1.25,Обнаружено DNS-событий: 4,4.0
+Suricata,medium,192.168.1.25,ET POLICY Possible DNS tunneling activity,2.0
+Suricata,high,192.168.1.25,ET INFO Suspicious high-frequency DNS TXT queries,1.0
+Suricata,medium,198.51.100.77,ET SCAN SSH connection attempt,2.0
+Suricata,high,192.168.1.55,ET MALWARE Suspicious outbound TLS connection (simulation),1.0
