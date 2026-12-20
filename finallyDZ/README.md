@@ -3,9 +3,6 @@
 Учебный проект по автоматизации сбора, анализа и реагирования на киберугрозы.
 Скрипт агрегирует данные из сетевых логов (Suricata) и внешних API (VirusTotal, Vulners), выявляет аномалии, рассчитывает уровень риска и автоматически реагирует на инциденты (с отправкой алертов в Telegram).
 
-![Python](https://img.shields.io/badge/Python-3.8%2B-blue?logo=python)
-![pytest](https://img.shields.io/badge/Tests-pytest-green?logo=pytest)
-
 ---
 
 ## 📑 Содержание
