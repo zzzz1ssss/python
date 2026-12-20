@@ -66,15 +66,7 @@ git clone https://github.com/zzzz1ssss/python.git
 cd python/finallytask/FinallyDZ
 ```
 
-### 2. Создайте виртуальное окружение и установите зависимости
-
-```bash
-python -m venv venv
-source venv/bin/activate        # Windows: venv\Scripts\activate
-pip install -r requirements.txt
-```
-
-### 3. Настройте секреты (Блок Б)
+### 2. Настройте секреты (Блок Б)
 
 Скопируйте `env.example` в `.env` и укажите свои токены:
 
@@ -87,7 +79,7 @@ API_KEY_VIRUSTOTAL=your_vt_key_here
 API_KEY_VULNERS=your_vulners_key_here
 ```
 
-### 4. Настройте пороги (по желанию)
+### 3. Настройте пороги (по желанию)
 
 Все пороги хранятся в `config.json`:
 
